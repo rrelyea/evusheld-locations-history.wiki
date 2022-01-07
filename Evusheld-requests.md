@@ -21,7 +21,7 @@ Insurance Companies
 State Health Dept's
 ============================================================
 - Provide guidance to Providers on patient prioritization.
-- Publish information about Evusheld to their residents. Make it findable by searing for "Evusheld" on the health dept websites. (tried 57 states/territories yesterday...very few (~10) had much at all)
+- Publish information about Evusheld to their residents. Make it findable by searching for "Evusheld" on the health dept websites. (tried 57 states/territories yesterday...very few (~10) had much at all - https://twitter.com/rrelyea/status/1479148633337446405)
 
 HealthData.gov
 =========================================
