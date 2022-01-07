@@ -23,9 +23,15 @@ State Health Dept's
 - Provide guidance to Providers on patient prioritization.
 - Publish information about Evusheld to their residents. Make it findable by searing for "Evusheld" on the health dept websites. (tried 57 states/territories yesterday...very few (~10) had much at all)
 
+HealthData.gov
+=========================================
+- Thanks! Love the data feed at: https://healthdata.gov/Health/COVID-19-Public-Therapeutic-Locator/rxn6-qnx8
+- Can we work to include a web page or email or phone that each provider gives for patient/doctor calls?
+
 Providers
 ===================
 - Start dosing asap. (Heard from one person that one provider is going to start dosing in 4-8 weeks: https://twitter.com/jamie_weisman/status/1479063110019338245?s=20)
 - Use case prioritization/lottery ... but be transparent about your process... which categories of people are getting picked right now, etc...
-- Publish information about Evusheld process to their residents. 
+- Publish information about Evusheld process to their residents, including how to get in line.
+- Publish best place to call/email to engage with health provider as a patient/doctor. Be responsive at that contact point.
 - Ensure people to stay calm (and stay safe) while dose flow hopefully improves, and process gets improved.
