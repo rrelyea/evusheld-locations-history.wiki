@@ -26,7 +26,7 @@ State Health Dept's
 HealthData.gov
 =========================================
 - Thanks! Love the data feed at: https://healthdata.gov/Health/COVID-19-Public-Therapeutic-Locator/rxn6-qnx8
-- Can we work to include a web page or email or phone that each provider gives for patient/doctor calls?
+- Can we work to include info web page url and email/phone that each provider gives for patient/doctor contacts?
 
 Providers
 ===================
