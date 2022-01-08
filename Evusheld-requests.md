@@ -1,4 +1,4 @@
-I'm writing this down so I can improve the list.
+I'm writing this down so I can improve the list. Also, asked in [this tweet](https://twitter.com/rrelyea/status/1479486178512441347?s=20).
 
 Here is a draft of what we would like for the immunocompromised community on the Evusheld front.
 
